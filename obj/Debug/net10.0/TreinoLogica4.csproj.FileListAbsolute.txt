@@ -1,0 +1,14 @@
+D:\TreinosLogica\TreinoLogica4\bin\Debug\net10.0\TreinoLogica4.exe
+D:\TreinosLogica\TreinoLogica4\bin\Debug\net10.0\TreinoLogica4.deps.json
+D:\TreinosLogica\TreinoLogica4\bin\Debug\net10.0\TreinoLogica4.runtimeconfig.json
+D:\TreinosLogica\TreinoLogica4\bin\Debug\net10.0\TreinoLogica4.dll
+D:\TreinosLogica\TreinoLogica4\bin\Debug\net10.0\TreinoLogica4.pdb
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.GeneratedMSBuildEditorConfig.editorconfig
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.AssemblyInfoInputs.cache
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.AssemblyInfo.cs
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.csproj.CoreCompileInputs.cache
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.dll
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\refint\TreinoLogica4.dll
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.pdb
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\TreinoLogica4.genruntimeconfig.cache
+D:\TreinosLogica\TreinoLogica4\obj\Debug\net10.0\ref\TreinoLogica4.dll
